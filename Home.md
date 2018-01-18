@@ -15,6 +15,16 @@ https://en.wikipedia.org/wiki/Modular_programming
 I think it will have to be event-based, being descriptive
 https://en.wikipedia.org/wiki/Event-driven_programming
 
+It's almost a type of metaprogramming I think
+https://en.wikipedia.org/wiki/Metaprogramming
+
+Also can learn from other languages with compile into multiple platforms and languages:
+* https://en.wikipedia.org/wiki/Haxe
+* https://en.wikipedia.org/wiki/Neko_(programming_language)
+* https://en.wikipedia.org/wiki/Monkey_X
+* https://en.wikipedia.org/wiki/Vala_(programming_language)
+* http://cordova.apache.org/docs/en/latest/
+
 Will it be https://en.wikipedia.org/wiki/Homoiconicity ?
 I think it might
 
