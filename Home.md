@@ -22,6 +22,10 @@ Web apps and desktop apps will meet in the middle
 http://2ality.blogspot.com/2008/04/online-eclipse-e4-lack-of-imagination.html
 
 
+I should review the cross-platform toolkits already available:
+https://en.wikipedia.org/wiki/Cross-platform
+
+
 
 ## Reading about similar projects
 * !!! https://en.wikipedia.org/wiki/XL_(programming_language)
