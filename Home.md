@@ -1,3 +1,3 @@
 This wiki serves as the design document for `strata`.
 
-You can view the [[Overview]].
+Read the [[Rationale]] then see the [[Overview]].
