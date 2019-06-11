@@ -6,3 +6,9 @@ We need declarative, resolution-independent 2D graphics, with utility to interac
 - See this bachelor thesis based on that paper https://www.informatik.uni-kiel.de/~mh/lehre/abschlussarbeiten/bsc/Teegen.pdf
 
 
+However, the complete specification of this domain would be too challenging and time consuming to prepare a sample application. The following primitives would probably be all that would be needed to construct a GUI and a toy application:
+- Paths
+- Transformations
+- Text
+- Rectangles (rounded, filled, and non-filled)
+- Circles
