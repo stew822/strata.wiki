@@ -12,3 +12,11 @@ However, the complete specification of this domain would be too challenging and 
 - Text
 - Rectangles (rounded, filled, and non-filled)
 - Circles
+
+## Graphical User Interface
+An extension of this problem domain would be a graphical user interface, which would need to add
+- stateful widgets
+- user interaction with the mouse and keyboard
+- "screens" (different collections of widgets that are shown at different times)
+
+Audio output would only need to be considered where videos are used, as by definiton audio isn't really required for a graphical user interface.
